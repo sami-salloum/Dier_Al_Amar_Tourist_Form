@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>دير القمر بعيون أهلها | Emotional Mapping</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <nav class="frame masthead-inner" aria-label="التنقّل">
+      <a class="brand" href="#top">دير القمر</a>
+      <div class="masthead-actions">
+        <button type="button" class="map-entry" id="open-memory-map">الخريطة والذكريات</button>
+        <button type="button" class="map-entry" id="open-gallery">معالم دير القمر</button>
+        <a class="jump" href="#survey" id="open-survey">الاستمارة <span aria-hidden="true">↓</span></a>
+      </div>
+    </nav>
+  </header>
+  <div class="hero" id="top">
+    <img id="hero-photo" src="./assets/deir-al-qamar-panorama.jpg" alt="ساحة الميدان وبيوت دير القمر على سفح الجبل" width="1920" height="999" fetchpriority="high">
+    <div class="hero-title frame">
+      <p class="hero-eyebrow"><span lang="en" dir="ltr">EMOTIONAL MAPPING</span></p>
+      <h1>دير القمر بعيون أهلها</h1>
+      <p><span lang="en" dir="ltr">Deir El Qamar Through Your Eyes</span></p>
+    </div>
+  </div>
+  <main class="frame">
+    <div class="project-intro">
+      <p class="lead">لكل شارع حكاية، ولكل بيت ذكرى، ولكل زاوية شعور.</p>
+      <p>دير القمر ليست مجرد مكان نعيش فيه، بل هي جزء من هويتنا وذكرياتنا وانتمائنا.</p>
+      <p>ندعوك إلى مشاركتنا جزءاً من حكاياتك، لنرسم معاً خريطة تعبّر عن دير القمر من خلال مشاعر أهلها وذكرياتهم وتجاربهم.</p>
+      <p class="english"><span lang="en" dir="ltr">Your Memory. Your Story. Our Collective Identity.</span></p>
+      <p class="duration">الوقت المتوقع للمشاركة: ٣–٥ دقائق.</p>
+    </div>
+    <section id="gallery" class="survey-step" aria-labelledby="gallery-title">
+      <h2 id="gallery-title" tabindex="-1">جولة بين معالم دير القمر</h2>
+      <p class="gallery-intro">تصفّح المعالم وشاركنا مشاعرك على الخريطة الشعورية.</p>
+      <div class="landmark-gallery">
+        <article class="landmark-card">
+          <button type="button" id="gallery-photo-midan" class="card-image" data-gallery-place="midan">
+            <img src="./assets/midan-square.jpg" width="800" height="600" loading="lazy" decoding="async" alt="ساحة الميدان القديمة والبيوت على التلّة خلفها">
+          </button>
+          <div class="card-body">
+            <h3>ساحة الميدان</h3>
+            <p id="gallery-note-midan">ساحة البلدة الرئيسية، المعروفة اليوم بساحة داني شمعون. تتوسّطها بركة مستديرة وتحيط بها مبانٍ من الحجر.</p>
+            <p class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Deir_El-Qamar_02.jpg" lang="en">Patrice Bon</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" lang="en">CC0</a></p>
+          </div>
+        </article>
+        <article class="landmark-card">
+          <button type="button" id="gallery-photo-church" class="card-image" data-gallery-place="church">
+            <img src="./assets/saydet-el-talleh-church.jpg" width="250" height="188" loading="lazy" decoding="async" alt="واجهة كنيسة سيدة التلّة في دير القمر">
+          </button>
+          <div class="card-body">
+            <h3>كنيسة سيدة التلّة</h3>
+            <p id="gallery-note-church">كنيسة مارونية في دير القمر. تضرّرت في زلزال وأُعيد بناؤها في عهد الأمير فخر الدين الأوّل.</p>
+            <p class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:DeirAlQamar-Saidet.jpg" lang="en">Heretiq</a> · <a href="https://creativecommons.org/licenses/by-sa/2.5/" lang="en">CC BY-SA 2.5</a></p>
+          </div>
+        </article>
+        <article class="landmark-card">
+          <button type="button" id="gallery-photo-mosque" class="card-image" data-gallery-place="mosque">
+            <img src="./assets/fakhreddine-mosque.jpg" width="250" height="225" loading="lazy" decoding="async" alt="مسجد الأمير فخر الدين ومئذنته الحجرية">
+          </button>
+          <div class="card-body">
+            <h3>مسجد الأمير فخر الدين</h3>
+            <p id="gallery-note-mosque">يقع قرب بركة الميدان. من أبرز تفاصيله المئذنة الحجرية المثمّنة، وهي من المعالم الظاهرة في صور الساحة.</p>
+            <p class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Fakhredine_mosque_-_Deir_al-Qamar_-_Lebanon.jpg" lang="en">Peripitus</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" lang="en">CC BY-SA 3.0</a></p>
+          </div>
+        </article>
+        <article class="landmark-card">
+          <button type="button" id="gallery-photo-wax" class="card-image" data-gallery-place="wax">
+            <img src="./assets/fakhreddine-palace.jpg" width="250" height="188" loading="lazy" decoding="async" alt="قصر فخر الدين في دير القمر">
+          </button>
+          <div class="card-body">
+            <h3>قصر فخر الدين</h3>
+            <p id="gallery-note-wax">يقع قصر فخر الدين الثاني إلى الشرق من ساحة الميدان. أُعيد بناؤه في القرن السابع عشر، ويضمّ متحف ماري باز للشمع.</p>
+            <p class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:DeirAlQamar-FakhredinePalace.jpg" lang="en">Heretiq</a> · <a href="https://creativecommons.org/licenses/by-sa/2.5/" lang="en">CC BY-SA 2.5</a></p>
+          </div>
+        </article>
+      </div>
+      <button type="button" class="primary" id="gallery-map">استكشف الخريطة الشعورية</button>
+      <p class="gallery-source">عن تاريخ المعالم <a href="https://whc.unesco.org/document/1118#page=143" target="_blank" rel="noopener noreferrer">وثيقة اليونسكو</a> و<a href="https://www.lebarmy.gov.lb/sites/default/files/army_magazine/12_18/ISSUE%20400.pdf#page=100" target="_blank" rel="noopener noreferrer">مجلة الجيش</a>. الصور مقتصّة للعرض.</p>
+    </section>
+
+    <div id="survey"></div>
+
+    <section id="relationship" class="survey-step form-panel survey-panel" aria-labelledby="relationship-title">
+      <h2 id="relationship-title" tabindex="-1">لنتعرّف إليك</h2>
+      <p class="english"><span lang="en" dir="ltr">Let’s Get to Know You</span></p>
+      <h3>١. ما علاقتك بدير القمر؟</h3>
+      <p class="survey-copy">اختَر الوصف الأقرب إلى تجربتك.</p>
+      <div class="choices">
+        <button type="button" class="choice" data-relation="born">ولدت ونشأت فيها وما زلت أقيم فيها.</button>
+        <button type="button" class="choice" data-relation="resident">أقيم فيها حالياً.</button>
+        <button type="button" class="choice" data-relation="lived_before">عشت فيها سابقاً.</button>
+        <button type="button" class="choice" data-relation="diaspora">مغترب ومن أبناء دير القمر وسبق لي العيش فيها.</button>
+        <button type="button" class="choice" data-relation="visitor">زائر أو سائح.</button>
+        <button type="button" class="choice" data-relation="never_lived">لم يسبق لي العيش فيها.</button>
+      </div>
+    </section>
+
+    <section id="questionnaire" class="survey-step form-panel survey-panel" aria-labelledby="questionnaire-title" hidden>
+      <p id="survey-progress" class="survey-progress" role="status"></p>
+      <p id="questionnaire-title" class="survey-copy" tabindex="-1">استمارة دير القمر بعيون أهلها</p>
+      <form id="survey-form" novalidate>
+        <div class="survey-page" data-survey-page="0">
+          <h2 tabindex="-1">لنتعرّف إليك</h2>
+          <p class="english"><span lang="en" dir="ltr">Let’s Get to Know You</span></p>
+          <hr class="survey-divider">
+          <fieldset class="survey-question">
+            <legend>٢. ما فئتك العمرية؟</legend>
+            <div class="answer-grid">
+              <label class="answer-option"><input type="radio" name="age" value="1"><span>18–25 سنة.</span></label>
+              <label class="answer-option"><input type="radio" name="age" value="2"><span>26–35 سنة.</span></label>
+              <label class="answer-option"><input type="radio" name="age" value="3"><span>36–45 سنة.</span></label>
+              <label class="answer-option"><input type="radio" name="age" value="4"><span>46–60 سنة.</span></label>
+              <label class="answer-option"><input type="radio" name="age" value="5"><span>أكثر من 60 سنة.</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="survey-question">
+            <legend>٣. كم سنة عشت في دير القمر؟</legend>
+            <div class="answer-grid">
+              <label class="answer-option"><input type="radio" name="years" value="1"><span>أقل من سنة.</span></label>
+              <label class="answer-option"><input type="radio" name="years" value="2"><span>من سنة إلى 5 سنوات.</span></label>
+              <label class="answer-option"><input type="radio" name="years" value="3"><span>من 6 إلى 10 سنوات.</span></label>
+              <label class="answer-option"><input type="radio" name="years" value="4"><span>من 11 إلى 20 سنة.</span></label>
+              <label class="answer-option"><input type="radio" name="years" value="5"><span>أكثر من 20 سنة.</span></label>
+              <label class="answer-option"><input type="radio" name="years" value="6"><span>طوال حياتي.</span></label>
+            </div>
+          </fieldset>
+        </div>
+        <div class="survey-page" data-survey-page="1" hidden>
+          <h2 tabindex="-1">خذنا إلى مكانك</h2>
+          <p class="english"><span lang="en" dir="ltr">Take Us to Your Place</span></p>
+          <hr class="survey-divider">
+          <p class="survey-copy">أغمض عينيك للحظة وفكّر في مكان في دير القمر يحمل معنى خاصاً بالنسبة إليك.</p>
+          <p class="survey-copy">ليس بالضرورة أن يكون معلماً تاريخياً مشهوراً، قد يكون بيتاً قديماً، شجرة، درجاً، شارعاً صغيراً أو مكاناً كنت تلتقي فيه بأصدقائك.</p>
+          <div class="survey-question">
+            <label for="survey-place"><strong>٤. أين يقع هذا المكان؟ <span aria-label="إلزامي">*</span></strong>
+              <span class="hint">اكتب اسم المكان أو وصف موقعه.</span>
+            </label>
+            <input id="survey-place" name="placeLabel" type="text" list="suggested-places" maxlength="180" required>
+            <datalist id="suggested-places"></datalist>
+          </div>
+          <fieldset class="survey-question">
+            <legend>٥. ما نوع المكان الذي اخترته؟</legend>
+            <div class="answer-grid">
+              <label class="answer-option"><input type="radio" name="placeType" value="1"><span>منزل أو مبنى سكني.</span></label>
+              <label class="answer-option"><input type="radio" name="placeType" value="2"><span>مبنى تاريخي أو تراثي.</span></label>
+              <label class="answer-option"><input type="radio" name="placeType" value="3"><span>مساحة طبيعية أو حديقة.</span></label>
+              <label class="answer-option"><input type="radio" name="placeType" value="4"><span>شارع أو زقاق.</span></label>
+              <label class="answer-option"><input type="radio" name="placeType" value="5"><span>ساحة عامة.</span></label>
+              <label class="answer-option"><input type="radio" name="placeType" value="6"><span>درج.</span></label>
+              <label class="answer-option"><input type="radio" name="placeType" value="7"><span>مكان ديني.</span></label>
+              <label class="answer-option"><input type="radio" name="placeType" value="8"><span>مكان تجاري.</span></label>
+              <label class="answer-option"><input type="radio" name="placeType" value="9"><span>مكان اجتماعي.</span></label>
+              <label class="answer-option"><input type="radio" name="placeType" value="10"><span>مكان آخر.</span></label>
+            </div>
+          </fieldset>
+        </div>
+        <div class="survey-page" data-survey-page="2" hidden>
+          <h2 tabindex="-1">لكل مكان حكاية</h2>
+          <p class="english"><span lang="en" dir="ltr">Every Place Has a Story</span></p>
+          <hr class="survey-divider">
+          <label for="survey-story" class="survey-question"><strong>٦. ما حكايتك مع هذا المكان؟ <span aria-label="إلزامي">*</span></strong>
+            <span class="hint">شاركنا ذكرى أو قصة أو تجربة عشتها في هذا المكان. ماذا يعني لك؟ وما الذي يجعله جزءاً من ذاكرتك؟</span>
+            <textarea id="survey-story" name="story" maxlength="3000" required></textarea>
+          </label>
+        </div>
+        <div class="survey-page" data-survey-page="3" hidden>
+          <h2 tabindex="-1">لو كان شعورك تجاه دير القمر لوناً، ماذا سيكون؟</h2>
+          <p class="english"><span lang="en" dir="ltr">If Your Feeling Towards Deir El Qamar Had a Color, What Would It Be?</span></p>
+          <hr class="survey-divider">
+          <fieldset class="survey-question">
+            <legend>٧. ما المشاعر التي تربطك بهذا المكان؟ <span aria-label="إلزامي">*</span></legend>
+            <p class="survey-copy">يمكنك اختيار أكثر من إجابة.</p>
+            <div class="answer-grid">
+              <label class="answer-option"><input type="checkbox" name="emotions" value="love"><span data-emotion="love">الحب والتعلّق</span></label>
+              <label class="answer-option"><input type="checkbox" name="emotions" value="joy"><span data-emotion="joy">السعادة والفرح</span></label>
+              <label class="answer-option"><input type="checkbox" name="emotions" value="nostalgia"><span data-emotion="nostalgia">الحنين والاشتياق</span></label>
+              <label class="answer-option"><input type="checkbox" name="emotions" value="calm"><span data-emotion="calm">الراحة والهدوء</span></label>
+              <label class="answer-option"><input type="checkbox" name="emotions" value="belonging"><span data-emotion="belonging">الانتماء والألفة</span></label>
+              <label class="answer-option"><input type="checkbox" name="emotions" value="pride"><span data-emotion="pride">الفخر والاعتزاز</span></label>
+              <label class="answer-option"><input type="checkbox" name="emotions" value="sadness"><span data-emotion="sadness">الحزن والفقدان</span></label>
+              <label class="answer-option"><input type="checkbox" name="emotions" value="fear"><span data-emotion="fear">الخوف وعدم الأمان</span></label>
+              <label class="answer-option"><input type="checkbox" name="emotions" value="loneliness"><span data-emotion="loneliness">الوحدة والعزلة</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="survey-question">
+            <legend>٨. ما مدى ارتباطك العاطفي بهذا المكان؟ <span aria-label="إلزامي">*</span></legend>
+            <div class="answer-grid rate">
+              <label class="answer-option"><input type="radio" name="intensity" value="1"><span>١. ارتباط ضعيف جداً.</span></label>
+              <label class="answer-option"><input type="radio" name="intensity" value="2"><span>٢. ارتباط ضعيف.</span></label>
+              <label class="answer-option"><input type="radio" name="intensity" value="3"><span>٣. ارتباط متوسط.</span></label>
+              <label class="answer-option"><input type="radio" name="intensity" value="4"><span>٤. ارتباط قوي.</span></label>
+              <label class="answer-option"><input type="radio" name="intensity" value="5"><span>٥. ارتباط قوي جداً.</span></label>
+            </div>
+          </fieldset>
+        </div>
+        <div class="survey-page" data-survey-page="4" hidden>
+          <h2 tabindex="-1">المكان في حياتك</h2>
+          <p class="english"><span lang="en" dir="ltr">The Place in Your Life</span></p>
+          <hr class="survey-divider">
+          <fieldset class="survey-question">
+            <legend>٩. لماذا يحمل هذا المكان قيمة خاصة بالنسبة إليك؟</legend>
+            <p class="survey-copy">يمكنك اختيار أكثر من إجابة.</p>
+            <div class="answer-grid">
+              <label class="answer-option"><input type="checkbox" name="reasons" value="1"><span>ذكريات الطفولة.</span></label>
+              <label class="answer-option"><input type="checkbox" name="reasons" value="2"><span>ذكريات عائلية.</span></label>
+              <label class="answer-option"><input type="checkbox" name="reasons" value="3"><span>لقاءات الأصدقاء.</span></label>
+              <label class="answer-option"><input type="checkbox" name="reasons" value="4"><span>الحياة اليومية.</span></label>
+              <label class="answer-option"><input type="checkbox" name="reasons" value="5"><span>المناسبات والاحتفالات.</span></label>
+              <label class="answer-option"><input type="checkbox" name="reasons" value="6"><span>العادات والتقاليد.</span></label>
+              <label class="answer-option"><input type="checkbox" name="reasons" value="7"><span>التاريخ والتراث.</span></label>
+              <label class="answer-option"><input type="checkbox" name="reasons" value="8"><span>جمال المكان والطبيعة.</span></label>
+              <label class="answer-option"><input type="checkbox" name="reasons" value="9"><span>تجربة شخصية مؤثرة.</span></label>
+              <label class="answer-option"><input type="checkbox" name="reasons" value="10"><span>سبب آخر.</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="survey-question">
+            <legend>١٠. كم مرة تزور هذا المكان؟</legend>
+            <div class="answer-grid">
+              <label class="answer-option"><input type="radio" name="frequency" value="1"><span>يومياً.</span></label>
+              <label class="answer-option"><input type="radio" name="frequency" value="2"><span>أسبوعياً.</span></label>
+              <label class="answer-option"><input type="radio" name="frequency" value="3"><span>شهرياً.</span></label>
+              <label class="answer-option"><input type="radio" name="frequency" value="4"><span>في المناسبات.</span></label>
+              <label class="answer-option"><input type="radio" name="frequency" value="5"><span>نادراً.</span></label>
+              <label class="answer-option"><input type="radio" name="frequency" value="6"><span>لم أعد أزوره.</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="survey-question">
+            <legend>١١. كيف ترى هذا المكان اليوم؟</legend>
+            <p class="survey-copy">يمكنك اختيار أكثر من إجابة.</p>
+            <div class="answer-grid">
+              <label class="answer-option"><input type="checkbox" name="present" value="1"><span>حيوي ومليء بالحياة.</span></label>
+              <label class="answer-option"><input type="checkbox" name="present" value="2"><span>محافظ على هويته.</span></label>
+              <label class="answer-option"><input type="checkbox" name="present" value="3"><span>هادئ ومريح.</span></label>
+              <label class="answer-option"><input type="checkbox" name="present" value="4"><span>مركز للتواصل الاجتماعي.</span></label>
+              <label class="answer-option"><input type="checkbox" name="present" value="5"><span>مهمل أو منسي.</span></label>
+              <label class="answer-option"><input type="checkbox" name="present" value="6"><span>تغيّر وفقد جزءاً من هويته.</span></label>
+              <label class="answer-option"><input type="checkbox" name="present" value="7"><span>بحاجة إلى الاهتمام والتطوير.</span></label>
+              <label class="answer-option"><input type="checkbox" name="present" value="8"><span>غير آمن.</span></label>
+            </div>
+          </fieldset>
+        </div>
+        <div class="survey-page" data-survey-page="5" hidden>
+          <h2 tabindex="-1">فلنتخيّل المستقبل معاً</h2>
+          <p class="english"><span lang="en" dir="ltr">Let’s Imagine Its Future Together</span></p>
+          <hr class="survey-divider">
+          <fieldset class="survey-question">
+            <legend>١٢. ماذا تتمنى لهذا المكان في المستقبل؟</legend>
+            <p class="survey-copy">يمكنك اختيار أكثر من إجابة.</p>
+            <div class="answer-grid">
+              <label class="answer-option"><input type="checkbox" name="future" value="1"><span>المحافظة عليه كما هو.</span></label>
+              <label class="answer-option"><input type="checkbox" name="future" value="2"><span>ترميمه والمحافظة على طابعه التراثي.</span></label>
+              <label class="answer-option"><input type="checkbox" name="future" value="3"><span>إعادة إحيائه اجتماعياً.</span></label>
+              <label class="answer-option"><input type="checkbox" name="future" value="4"><span>إقامة مهرجانات ونشاطات ثقافية.</span></label>
+              <label class="answer-option"><input type="checkbox" name="future" value="5"><span>إضافة مساحات خضراء.</span></label>
+              <label class="answer-option"><input type="checkbox" name="future" value="6"><span>تحسين الإنارة والأمان.</span></label>
+              <label class="answer-option"><input type="checkbox" name="future" value="7"><span>تحسين إمكانية الوصول.</span></label>
+              <label class="answer-option"><input type="checkbox" name="future" value="8"><span>تحسين النظافة والصيانة.</span></label>
+              <label class="answer-option"><input type="checkbox" name="future" value="9"><span>تنظيم حركة السير ومواقف السيارات.</span></label>
+              <label class="answer-option"><input type="checkbox" name="future" value="10"><span>إعادة تنظيمه وتطويره.</span></label>
+              <label class="answer-option"><input type="checkbox" name="future" value="11"><span>أخرى.</span></label>
+            </div>
+          </fieldset>
+          <label for="survey-decision" class="survey-question"><strong>١٣. لو كان بإمكانك اتخاذ قرار واحد بشأن هذا المكان، ماذا سيكون؟</strong>
+            <span class="hint">اختياري</span>
+            <textarea id="survey-decision" name="decision" maxlength="3000"></textarea>
+          </label>
+        </div>
+        <div class="survey-page" data-survey-page="6" hidden>
+          <h2 tabindex="-1">ذكرياتك جزء من ذاكرتنا</h2>
+          <p class="english"><span lang="en" dir="ltr">Your Memory Matters</span></p>
+          <hr class="survey-divider">
+          <fieldset class="survey-question">
+            <legend>١٤. هل تسمح باستخدام مشاركتك لأغراض البحث وعرضها على الخريطة؟ <span aria-label="إلزامي">*</span></legend>
+            <div class="answer-grid">
+              <label class="answer-option"><input type="radio" name="consent" value="yes"><span>نعم، أوافق على استخدامها للبحث وعرض قصتي على الخريطة دون ذكر اسمي.</span></label>
+              <label class="answer-option"><input type="radio" name="consent" value="no"><span>لا، لا أوافق على استخدام مشاركتي.</span></label>
+            </div>
+          </fieldset>
+        </div>
+        <p id="survey-error" class="error" role="alert" hidden></p>
+        <div class="survey-actions">
+          <button type="button" class="secondary" id="survey-prev">رجوع</button>
+          <button type="button" class="primary" id="survey-next">متابعة</button>
+          <button type="submit" class="primary" id="submit-survey" hidden>إرسال الاستمارة</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="thanks" class="survey-step form-panel survey-panel" aria-labelledby="thanks-title" hidden>
+      <h2 id="thanks-title" tabindex="-1">شكراً لاهتمامك بدير القمر</h2>
+      <div class="thanks-copy">
+        <p id="thanks-message"></p>
+        <p id="thanks-english" class="english" hidden><span lang="en" dir="ltr">Thank you for sharing your memory.</span></p>
+        <p id="thanks-tagline" class="english" hidden><span lang="en" dir="ltr">One Memory. One Color. One Living Village.</span></p>
+        <h3>اكتشف خريطة دير القمر الشعورية</h3>
+        <p class="english"><span lang="en" dir="ltr">Explore the Living Emotional Map</span></p>
+        <p>اكتشف كيف يرى أهل دير القمر قريتهم من خلال الألوان والذكريات والمشاعر.</p>
+        <p class="english"><span lang="en" dir="ltr">Discover Deir El Qamar Through the Eyes of Its People.</span></p>
+        <div class="survey-actions">
+          <button type="button" class="secondary" id="thanks-gallery">تصفّح صور المعالم</button>
+          <button type="button" class="primary" id="thanks-map">استكشف الخريطة الشعورية</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="place" class="survey-step" aria-labelledby="place-title" hidden>
+      <button type="button" class="back" id="place-back">رجوع</button>
+      <h2 id="place-title" tabindex="-1">الخريطة الشعورية لدير القمر</h2>
+      <p class="error" id="map-status" role="status" hidden>تعذّر تحميل الخريطة هلّق. جرّبوا مرة تانية بعد شوي.</p>
+      <div class="map-totals" aria-label="حصيلة الذكريات">
+        <span><b id="total-memories">٠</b> ذكرى</span>
+        <span><b id="total-impressions">٠</b> انطباع زائر</span>
+        <span><b id="total-places">٠</b> مكان عليه مشاركات</span>
+      </div>
+      <div class="map-filters" role="group" aria-label="تصفية الذكريات حسب الشعور">
+        <button type="button" data-map-filter="all" aria-pressed="true">الكل</button>
+        <button type="button" data-map-filter="love" data-emotion="love" aria-pressed="false">حب</button>
+        <button type="button" data-map-filter="joy" data-emotion="joy" aria-pressed="false">فرح</button>
+        <button type="button" data-map-filter="nostalgia" data-emotion="nostalgia" aria-pressed="false">حنين</button>
+        <button type="button" data-map-filter="calm" data-emotion="calm" aria-pressed="false">راحة</button>
+        <button type="button" data-map-filter="belonging" data-emotion="belonging" aria-pressed="false">انتماء</button>
+        <button type="button" data-map-filter="pride" data-emotion="pride" aria-pressed="false">فخر</button>
+        <button type="button" data-map-filter="sadness" data-emotion="sadness" aria-pressed="false">حزن</button>
+        <button type="button" data-map-filter="fear" data-emotion="fear" aria-pressed="false">خوف</button>
+        <button type="button" data-map-filter="loneliness" data-emotion="loneliness" aria-pressed="false">وحدة</button>
+      </div>
+      <div class="map-layout">
+        <div>
+          <div class="map" id="map" role="group" aria-label="معالم دير القمر">
+            <img class="map-art" src="./assets/emotional-map.svg" alt="" aria-hidden="true">
+          </div>
+          <p class="map-note">لون النقطة بيدلّ على الشعور الأبرز. الوهج بيقوى مع المشاركات وقوّة شعورها.</p>
+          <details id="place-index">
+            <summary>قائمة المعالم</summary>
+            <div class="place-list" id="place-list"></div>
+          </details>
+        </div>
+        <aside class="selection">
+          <h3>المكان المختار</h3>
+          <p id="place-status" role="status">اختر أحد المعالم على الخريطة.</p>
+          <div id="selection-notes" class="selection-notes" hidden>
+            <img id="selection-photo" alt="">
+            <p id="selection-description"></p>
+          </div>
+          <p class="survey-copy"><button type="button" class="primary" id="open-impression" hidden>شاركنا شعورك</button></p>
+          <p id="memory-count" class="memory-count" hidden></p>
+          <div id="emotion-bar" class="emotion-bar" aria-hidden="true" hidden></div>
+          <div id="place-archive" hidden>
+            <div class="archive-tabs archive-controls" role="group" aria-label="أرشيف المكان">
+              <button type="button" class="secondary" data-archive-kind="memory" aria-pressed="true">ذكريات</button>
+              <button type="button" class="secondary" data-archive-kind="impression" aria-pressed="false">انطباعات الزوّار</button>
+              <button type="button" class="secondary" data-archive-kind="photo" aria-pressed="false">صور قديمة</button>
+            </div>
+            <p class="memory-count" id="archive-status" role="status" hidden></p>
+            <ul class="memory-list" id="place-memories"></ul>
+            <div class="archive-pages archive-controls" id="archive-pages" hidden>
+              <button type="button" class="secondary" id="archive-previous">السابق</button>
+              <p id="archive-range"></p>
+              <button type="button" class="secondary" id="archive-next">عرض المزيد</button>
+            </div>
+          </div>
+          <button type="button" class="secondary" id="add-memory">شاركنا حكايتك</button>
+        </aside>
+      </div>
+      <p class="map-note"><button type="button" class="back" id="browse-other-places">مشاركات من شوارع وأماكن تانية</button></p>
+      <p id="impression-status" class="survey-copy" role="status" hidden></p>
+      <div id="impression-panel" class="form-panel survey-panel" hidden>
+        <h3 id="impression-title" tabindex="-1">شاركنا شعورك</h3>
+        <p id="impression-place" class="survey-copy"></p>
+        <form id="impression-form" novalidate>
+          <fieldset class="survey-question">
+            <legend>شو حسّيت بهالمعلم؟</legend>
+            <div class="answer-grid" id="impression-options"></div>
+          </fieldset>
+          <label for="impression-intensity" class="survey-question"><strong>قوّة الشعور</strong>
+            <select id="impression-intensity" name="intensity" required>
+              <option value="">اختَر من ١ لـ٥</option>
+              <option value="1">١</option><option value="2">٢</option><option value="3">٣</option>
+              <option value="4">٤</option><option value="5">٥</option>
+            </select>
+          </label>
+          <label for="impression-story" class="survey-question"><strong>خبرنا شو حسّيت، إذا بتحب</strong>
+            <textarea id="impression-story" name="story" maxlength="500"></textarea>
+          </label>
+          <p class="survey-copy">بالإرسال، بتوافق إنّه يظهر انطباعك عالخريطة بلا اسم.</p>
+          <p id="impression-error" class="error" role="alert" hidden></p>
+          <div class="survey-actions">
+            <button type="submit" class="primary" id="impression-submit">شارك شعورك عالخريطة</button>
+            <button type="button" class="secondary" id="impression-close">رجوع إلى الخريطة</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="frame footer-inner">
+      <p>كلية الفنون والعمارة</p>
+      <p class="photo-credit">الصورة <a href="https://commons.wikimedia.org/wiki/File:Deir_El-Qamar.jpg" lang="en">Niels Elgaard Larsen</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" lang="en">CC BY-SA 3.0</a> · مقتصّة للعرض</p>
+    </div>
+  </footer>
+  <script src="./app.js" defer></script>
+</body>
+</html>
