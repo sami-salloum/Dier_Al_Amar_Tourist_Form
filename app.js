@@ -35,6 +35,7 @@ const impressionPanel = byId("impression-panel");
 const landmarkControls = new Map();
 const mapFilters = Array.from(document.querySelectorAll("[data-map-filter]"));
 const archiveTabs = Array.from(document.querySelectorAll("[data-archive-kind]"));
+const curatedPhotos = Array.from(document.querySelectorAll("[data-curated-archive]"));
 const sharedMap = Boolean(window.google?.script?.run);
 
 let relationship = null;
@@ -70,6 +71,14 @@ function focusGallery() {
 
 byId("open-gallery").addEventListener("click", focusGallery);
 byId("thanks-gallery").addEventListener("click", focusGallery);
+byId("selection-guide").addEventListener("click", () => {
+  const guide = landmark && byId("guide-" + landmark.id);
+  if (!guide) return;
+  const group = guide.closest("details");
+  if (group) group.open = true;
+  byId("guide-title-" + landmark.id).focus({ preventScroll: true });
+  guide.scrollIntoView({ block: "start" });
+});
 byId("open-survey").addEventListener("click", event => {
   event.preventDefault();
   showStep("relationship");
@@ -198,10 +207,18 @@ function updateLandmark() {
     selectionPhoto.src = photo.src;
     selectionPhoto.alt = photo.alt;
     byId("selection-description").textContent = byId("gallery-note-" + landmark.id).textContent;
+    byId("selection-credit").replaceChildren(copyGalleryCredit(landmark.id));
   } else {
     selectionPhoto.removeAttribute("src");
+    byId("selection-credit").replaceChildren();
   }
   renderMemoryMap();
+}
+
+function copyGalleryCredit(placeId) {
+  const credit = byId("gallery-credit-" + placeId).cloneNode(true);
+  credit.removeAttribute("id");
+  return credit;
 }
 
 function filterMap(emotion) {
@@ -275,12 +292,20 @@ async function refreshArchive() {
   const status = byId("archive-status");
   const list = byId("place-memories");
   const pagination = byId("archive-pages");
+  const curated = byId("curated-archive");
+  const curatedPlace = archiveKind === "photo" ? archivePlace : "";
+  if (curated.dataset.place !== curatedPlace) {
+    const photos = curatedPhotos.filter(photo => photo.dataset.curatedArchive === curatedPlace);
+    curated.replaceChildren(...photos.map(copyArchivePhoto));
+    curated.hidden = photos.length === 0;
+    curated.dataset.place = curatedPlace;
+  }
   const start = archivePage * 3;
   const key = [archivePlace, archiveKind, activeEmotion, archivePage].join("|");
   if (sharedMap && key !== lastArchiveKey) {
     pagination.hidden = true;
     list.replaceChildren();
-    status.hidden = false;
+    status.hidden = !curated.hidden;
     status.textContent = "عم نحمّل الأرشيف…";
   }
   lastArchiveKey = key;
@@ -300,7 +325,7 @@ async function refreshArchive() {
       refreshArchive();
       return;
     }
-    status.hidden = data.total > 0 && archivePlace !== "custom";
+    status.hidden = (data.total > 0 || !curated.hidden) && archivePlace !== "custom";
     status.textContent = data.total ? "شوارع وأماكن تانية" :
       archiveKind === "photo" ? "ما في صور أرشيفية منشورة لهالمكان بعد." :
       archiveKind === "memory" ? "ما في ذكريات منشورة بهالقسم بعد." : "ما في انطباعات منشورة بهالقسم بعد.";
@@ -314,9 +339,23 @@ async function refreshArchive() {
     if (version !== archiveVersion) return;
     list.replaceChildren();
     pagination.hidden = true;
-    status.hidden = false;
+    status.hidden = !curated.hidden;
     status.textContent = "ما قدرنا نحمّل الأرشيف هلّق.";
   }
+}
+
+function copyArchivePhoto(photo) {
+  const copy = photo.cloneNode(true);
+  copy.removeAttribute("data-curated-archive");
+  if (photo.tagName === "FIGURE") return copy;
+  const figure = document.createElement("figure");
+  figure.className = "guide-photo";
+  const caption = document.createElement("figcaption");
+  const description = document.createElement("span");
+  description.textContent = photo.alt;
+  caption.append(description, copyGalleryCredit(photo.dataset.curatedArchive));
+  figure.append(copy, caption);
+  return figure;
 }
 
 function photoCard(photo) {

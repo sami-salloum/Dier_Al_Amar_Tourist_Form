@@ -40,47 +40,160 @@
       <h2 id="gallery-title" tabindex="-1">جولة بين معالم دير القمر</h2>
       <p class="gallery-intro">تصفّح المعالم وشاركنا مشاعرك على الخريطة الشعورية.</p>
       <div class="landmark-gallery">
-        <article class="landmark-card">
-          <button type="button" id="gallery-photo-midan" class="card-image" data-gallery-place="midan">
-            <img src="./assets/midan-square.jpg" width="800" height="600" loading="lazy" decoding="async" alt="ساحة الميدان القديمة والبيوت على التلّة خلفها">
+        <article class="landmark-card" id="guide-midan">
+          <button type="button" id="gallery-photo-midan" class="card-image" data-gallery-place="midan" aria-label="شوف ساحة الميدان عالخريطة">
+            <img src="./assets/midan-square.jpg" alt="الساحة والمباني الحجرية المحيطة فيها" loading="lazy" decoding="async">
           </button>
           <div class="card-body">
-            <h3>ساحة الميدان</h3>
-            <p id="gallery-note-midan">ساحة البلدة الرئيسية، المعروفة اليوم بساحة داني شمعون. تتوسّطها بركة مستديرة وتحيط بها مبانٍ من الحجر.</p>
-            <p class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Deir_El-Qamar_02.jpg" lang="en">Patrice Bon</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" lang="en">CC0</a></p>
+            <h3 tabindex="-1" id="guide-title-midan">ساحة الميدان</h3>
+            <p id="gallery-note-midan">ساحة داني شمعون هي قلب البلدة القديمة. تتلاقى عندها الأزقّة التي تصل الساحة بالبيوت والأسواق؛ وتوسّطتها بركة مستديرة أعيدت إلى موضعها في الساحة أثناء أعمال الترميم. بتبيّن صورة الأرشيف شكل الميدان والبيوت حواليه قبل قرن تقريباً.</p>
+            <p class="photo-credit" id="gallery-credit-midan"><a href="https://commons.wikimedia.org/wiki/File:Deir_El-Qamar_02.jpg" target="_blank" rel="noopener noreferrer">Patrice Bon</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0 1.0</a> · ٢٠١٩ · <a href="https://www.lebarmy.gov.lb/sites/default/files/army_magazine/12_18/ISSUE%20400.pdf#page=100" target="_blank" rel="noopener noreferrer">مرجع النبذة</a></p>
+            <details class="guide-photos">
+              <summary>صور إضافية (٢)</summary>
+              <figure class="guide-photo">
+                <a href="https://commons.wikimedia.org/wiki/File:Dany_Chamoun_Square_04.jpg" target="_blank" rel="noopener noreferrer"><img src="./assets/midan-chamoun-monument.jpg" alt="نصب داني شمعون وسط الميدان" loading="lazy" decoding="async"></a>
+                <figcaption><span>نصب داني شمعون وسط الميدان · ٢٠٢٦</span><small class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Dany_Chamoun_Square_04.jpg" target="_blank" rel="noopener noreferrer">باسم</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></small></figcaption>
+              </figure>
+              <figure class="guide-photo" data-curated-archive="midan">
+                <a href="https://www.loc.gov/pictures/item/2019706233/" target="_blank" rel="noopener noreferrer"><img src="./assets/midan-matson-archive.jpg" alt="البركة والبيوت المحيطة بها في صورة أرشيفية" loading="lazy" decoding="async"></a>
+                <figcaption><span>البركة والبيوت المحيطة بها في صورة أرشيفية · نحو ١٩٢٠–١٩٣٣</span><small class="photo-credit"><a href="https://www.loc.gov/pictures/item/2019706233/" target="_blank" rel="noopener noreferrer">مجموعة ماتسون، مكتبة الكونغرس</a> · <a href="https://www.loc.gov/pictures/collection/matpc/rights.html" target="_blank" rel="noopener noreferrer">لا قيود نشر معروفة</a></small></figcaption>
+              </figure>
+            </details>
           </div>
         </article>
-        <article class="landmark-card">
-          <button type="button" id="gallery-photo-church" class="card-image" data-gallery-place="church">
-            <img src="./assets/saydet-el-talleh-church.jpg" width="250" height="188" loading="lazy" decoding="async" alt="واجهة كنيسة سيدة التلّة في دير القمر">
+        <article class="landmark-card" id="guide-church">
+          <button type="button" id="gallery-photo-church" class="card-image" data-gallery-place="church" aria-label="شوف كنيسة سيدة التلّة عالخريطة">
+            <img src="./assets/saydet-el-talleh-church.jpg" alt="واجهة كنيسة سيدة التلّة" loading="lazy" decoding="async">
           </button>
           <div class="card-body">
-            <h3>كنيسة سيدة التلّة</h3>
-            <p id="gallery-note-church">كنيسة مارونية في دير القمر. تضرّرت في زلزال وأُعيد بناؤها في عهد الأمير فخر الدين الأوّل.</p>
-            <p class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:DeirAlQamar-Saidet.jpg" lang="en">Heretiq</a> · <a href="https://creativecommons.org/licenses/by-sa/2.5/" lang="en">CC BY-SA 2.5</a></p>
+            <h3 tabindex="-1" id="guide-title-church">كنيسة سيدة التلّة</h3>
+            <p id="gallery-note-church">كنيسة مارونية تُعرف أيضاً بسيدة التل. تذكر دراسة إيكوموس أنها أُعيد بناؤها في عهد فخر الدين الأول بعد زلزال قديم. بين لقطات الخارج والداخل، منقدر نشوف الجدران الحجرية، الأقواس، وكيف بيتغيّر الضوء باتجاه المذبح.</p>
+            <p class="photo-credit" id="gallery-credit-church"><a href="https://commons.wikimedia.org/wiki/File:DeirAlQamar-Saidet.jpg" target="_blank" rel="noopener noreferrer">Heretiq</a> · <a href="https://creativecommons.org/licenses/by-sa/2.5/" target="_blank" rel="noopener noreferrer">CC BY-SA 2.5</a> · ٢٠٠٥ · <a href="https://whc.unesco.org/document/1118#page=144" target="_blank" rel="noopener noreferrer">مرجع النبذة</a></p>
+            <details class="guide-photos">
+              <summary>صور إضافية (٢)</summary>
+              <figure class="guide-photo">
+                <a href="https://commons.wikimedia.org/wiki/File:Deir_El-Qamar_04.jpg" target="_blank" rel="noopener noreferrer"><img src="./assets/saydet-el-talleh-exterior.jpg" alt="الكنيسة من الساحة المحاذية لها" loading="lazy" decoding="async"></a>
+                <figcaption><span>الكنيسة من الساحة المحاذية لها · ٢٠١٩</span><small class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Deir_El-Qamar_04.jpg" target="_blank" rel="noopener noreferrer">Patrice Bon</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0 1.0</a></small></figcaption>
+              </figure>
+              <figure class="guide-photo">
+                <a href="https://commons.wikimedia.org/wiki/File:Deir_El-Qamar_07.jpg" target="_blank" rel="noopener noreferrer"><img src="./assets/saydet-el-talleh-interior.jpg" alt="الداخل الحجري باتجاه المذبح" loading="lazy" decoding="async"></a>
+                <figcaption><span>الداخل الحجري باتجاه المذبح · ٢٠١٩</span><small class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Deir_El-Qamar_07.jpg" target="_blank" rel="noopener noreferrer">Patrice Bon</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0 1.0</a></small></figcaption>
+              </figure>
+            </details>
           </div>
         </article>
-        <article class="landmark-card">
-          <button type="button" id="gallery-photo-mosque" class="card-image" data-gallery-place="mosque">
-            <img src="./assets/fakhreddine-mosque.jpg" width="250" height="225" loading="lazy" decoding="async" alt="مسجد الأمير فخر الدين ومئذنته الحجرية">
+        <article class="landmark-card" id="guide-mosque">
+          <button type="button" id="gallery-photo-mosque" class="card-image" data-gallery-place="mosque" aria-label="شوف مسجد الأمير فخر الدين عالخريطة">
+            <img src="./assets/fakhreddine-mosque.jpg" alt="الجامع ومئذنته الحجرية" loading="lazy" decoding="async">
           </button>
           <div class="card-body">
-            <h3>مسجد الأمير فخر الدين</h3>
-            <p id="gallery-note-mosque">يقع قرب بركة الميدان. من أبرز تفاصيله المئذنة الحجرية المثمّنة، وهي من المعالم الظاهرة في صور الساحة.</p>
-            <p class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Fakhredine_mosque_-_Deir_al-Qamar_-_Lebanon.jpg" lang="en">Peripitus</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" lang="en">CC BY-SA 3.0</a></p>
+            <h3 tabindex="-1" id="guide-title-mosque">مسجد الأمير فخر الدين</h3>
+            <p id="gallery-note-mosque">يقع الجامع بمحاذاة ساحة الميدان. تؤرّخ دراسة إيكوموس بداية تشييده بسنة ١٤٩٣، وتصف عمارته بالطراز المملوكي. مئذنته المثمّنة وتفاصيله الهندسية من ملامحه، ومن الساحة منشوف كيف الجامع جزء من نسيج البلدة.</p>
+            <p class="photo-credit" id="gallery-credit-mosque"><a href="https://commons.wikimedia.org/wiki/File:Fakhredine_mosque_-_Deir_al-Qamar_-_Lebanon.jpg" target="_blank" rel="noopener noreferrer">Peripitus</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a> · ٢٠٠٩ · <a href="https://whc.unesco.org/document/1118#page=144" target="_blank" rel="noopener noreferrer">مرجع النبذة</a></p>
+            <details class="guide-photos">
+              <summary>صور إضافية (٢)</summary>
+              <figure class="guide-photo">
+                <a href="https://commons.wikimedia.org/wiki/File:Deir_El-Qamar_mosqu%C3%A9e_Fakhreddine.jpg" target="_blank" rel="noopener noreferrer"><img src="./assets/fakhreddine-mosque-square.jpg" alt="الجامع من الجهة المفتوحة على الميدان" loading="lazy" decoding="async"></a>
+                <figcaption><span>الجامع من الجهة المفتوحة على الميدان · ٢٠١٩</span><small class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Deir_El-Qamar_mosqu%C3%A9e_Fakhreddine.jpg" target="_blank" rel="noopener noreferrer">Patrice Bon</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0 1.0</a></small></figcaption>
+              </figure>
+              <figure class="guide-photo">
+                <a href="https://commons.wikimedia.org/wiki/File:Emir_Fakhreddine_I_Mosque_01.jpg" target="_blank" rel="noopener noreferrer"><img src="./assets/fakhreddine-mosque-minaret.jpg" alt="مئذنة الجامع والبيوت على التل خلفها" loading="lazy" decoding="async"></a>
+                <figcaption><span>مئذنة الجامع والبيوت على التل خلفها · ٢٠٢٦</span><small class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Emir_Fakhreddine_I_Mosque_01.jpg" target="_blank" rel="noopener noreferrer">باسم</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></small></figcaption>
+              </figure>
+            </details>
           </div>
         </article>
-        <article class="landmark-card">
-          <button type="button" id="gallery-photo-wax" class="card-image" data-gallery-place="wax">
-            <img src="./assets/fakhreddine-palace.jpg" width="250" height="188" loading="lazy" decoding="async" alt="قصر فخر الدين في دير القمر">
+        <article class="landmark-card" id="guide-wax">
+          <button type="button" id="gallery-photo-wax" class="card-image" data-gallery-place="wax" aria-label="شوف قصر فخر الدين عالخريطة">
+            <img src="./assets/fakhreddine-palace.jpg" alt="واجهة القصر الحجرية" loading="lazy" decoding="async">
           </button>
           <div class="card-body">
-            <h3>قصر فخر الدين</h3>
-            <p id="gallery-note-wax">يقع قصر فخر الدين الثاني إلى الشرق من ساحة الميدان. أُعيد بناؤه في القرن السابع عشر، ويضمّ متحف ماري باز للشمع.</p>
-            <p class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:DeirAlQamar-FakhredinePalace.jpg" lang="en">Heretiq</a> · <a href="https://creativecommons.org/licenses/by-sa/2.5/" lang="en">CC BY-SA 2.5</a></p>
+            <h3 tabindex="-1" id="guide-title-wax">قصر فخر الدين</h3>
+            <p id="gallery-note-wax">على الجهة الشرقية من الميدان، أُعيد بناء قصر فخر الدين الثاني نحو سنة ١٦٢٥. بيتوزّع بناؤه حول فناء مرصوف، ومدخله المنعطف بيقود للداخل عبر ممر مقبّب. ويضم القصر متحف ماري باز للشمع.</p>
+            <p class="photo-credit" id="gallery-credit-wax"><a href="https://commons.wikimedia.org/wiki/File:DeirAlQamar-FakhredinePalace.jpg" target="_blank" rel="noopener noreferrer">Heretiq</a> · <a href="https://creativecommons.org/licenses/by-sa/2.5/" target="_blank" rel="noopener noreferrer">CC BY-SA 2.5</a> · ٢٠٠٥ · <a href="https://whc.unesco.org/document/1118#page=143" target="_blank" rel="noopener noreferrer">مرجع النبذة</a></p>
+            <details class="guide-photos">
+              <summary>صور إضافية (٢)</summary>
+              <figure class="guide-photo">
+                <a href="https://commons.wikimedia.org/wiki/File:Deir_El-Qamar_Mus%C3%A9e_de_cire_%C2%AB_Marie_Baz_%C2%BB_01.jpg" target="_blank" rel="noopener noreferrer"><img src="./assets/fakhreddine-palace-museum.jpg" alt="واجهة القصر عند متحف ماري باز" loading="lazy" decoding="async"></a>
+                <figcaption><span>واجهة القصر عند متحف ماري باز · ٢٠١٩</span><small class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Deir_El-Qamar_Mus%C3%A9e_de_cire_%C2%AB_Marie_Baz_%C2%BB_01.jpg" target="_blank" rel="noopener noreferrer">Patrice Bon</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0 1.0</a></small></figcaption>
+              </figure>
+              <figure class="guide-photo">
+                <a href="https://commons.wikimedia.org/wiki/File:Deir_El-Qamar_Mus%C3%A9e_de_cire_%C2%AB_Marie_Baz_%C2%BB_02.jpg" target="_blank" rel="noopener noreferrer"><img src="./assets/fakhreddine-palace-fountain.jpg" alt="حوض حجري داخل متحف ماري باز" loading="lazy" decoding="async"></a>
+                <figcaption><span>حوض حجري داخل متحف ماري باز · ٢٠١٩</span><small class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Deir_El-Qamar_Mus%C3%A9e_de_cire_%C2%AB_Marie_Baz_%C2%BB_02.jpg" target="_blank" rel="noopener noreferrer">Patrice Bon</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0 1.0</a></small></figcaption>
+              </figure>
+            </details>
           </div>
         </article>
       </div>
+      <details id="more-landmarks" class="more-landmarks">
+        <summary>معالم وصور أرشيفية إضافية</summary>
+        <div class="landmark-gallery">
+        <article class="landmark-card" id="guide-silk">
+          <button type="button" id="gallery-photo-silk" class="card-image" data-gallery-place="silk" aria-label="شوف سوق الحرير (القيصرية) عالخريطة">
+            <img src="./assets/silk-khan-facade.jpg" alt="واجهة خان الحرير والأقواس المطلّة على الطريق" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3 tabindex="-1" id="guide-title-silk">سوق الحرير (القيصرية)</h3>
+            <p id="gallery-note-silk">كانت القيصرية في الجهة الشمالية من الميدان، وشُيّدت في القرن السابع عشر لتجارة الحرير والمجوهرات وغيرها. المحال تحت الرواق بتطلّ على فناء فيه حوض، وهالتخطيط بيوضّح كيف كانت التجارة تجتمع بمكان واحد.</p>
+            <p class="photo-credit" id="gallery-credit-silk"><a href="https://commons.wikimedia.org/wiki/File:DeirAlQamar-SilkKhan.jpg" target="_blank" rel="noopener noreferrer">Heretiq</a> · <a href="https://creativecommons.org/licenses/by-sa/2.5/" target="_blank" rel="noopener noreferrer">CC BY-SA 2.5</a> · ٢٠٠٥ · <a href="https://whc.unesco.org/document/1118#page=143" target="_blank" rel="noopener noreferrer">مرجع النبذة</a></p>
+            <details class="guide-photos">
+              <summary>صور إضافية (١)</summary>
+              <figure class="guide-photo">
+                <a href="https://commons.wikimedia.org/wiki/File:Courccfdeir.jpg" target="_blank" rel="noopener noreferrer"><img src="./assets/silk-khan-courtyard.jpg" alt="الفناء الداخلي للقيصرية والرواق حول الحوض" loading="lazy" decoding="async"></a>
+                <figcaption><span>الفناء الداخلي للقيصرية والرواق حول الحوض · ٢٠٠٧</span><small class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Courccfdeir.jpg" target="_blank" rel="noopener noreferrer">Corto72</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a></small></figcaption>
+              </figure>
+            </details>
+          </div>
+        </article>
+        <article class="landmark-card" id="guide-synagogue">
+          <button type="button" id="gallery-photo-synagogue" class="card-image" data-gallery-place="synagogue" aria-label="شوف الكنيس القديم عالخريطة">
+            <img src="./assets/old-synagogue-facade.jpg" alt="واجهة الكنيس القديم والنوافذ الحجرية" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3 tabindex="-1" id="guide-title-synagogue">الكنيس القديم</h3>
+            <p id="gallery-note-synagogue">ينتمي الكنيس القديم إلى العهد المعني في القرن السابع عشر، ويرتبط بتاريخ الجماعة اليهودية التي عاشت في البلدة. تقع واجهته الحجرية ضمن النسيج العمراني القديم، ويبرز فيها المندلون، وهو تفصيل معماري مألوف في البيوت اللبنانية.</p>
+            <p class="photo-credit" id="gallery-credit-synagogue"><a href="https://commons.wikimedia.org/wiki/File:Deir_synagogue.jpg" target="_blank" rel="noopener noreferrer">Corto72</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a> · ٢٠٠٧ · <a href="https://whc.unesco.org/document/1118#page=144" target="_blank" rel="noopener noreferrer">مرجع النبذة</a></p>
+          </div>
+        </article>
+        <article class="landmark-card" id="guide-serail">
+          <button type="button" id="gallery-photo-serail" class="card-image" data-gallery-place="serail" aria-label="شوف السراي الشهابي عالخريطة">
+            <img src="./assets/shehab-serail-matson-archive.jpg" alt="بوابة السراي القديم كما تظهر في صورة ماتسون" data-curated-archive="serail" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3 tabindex="-1" id="guide-title-serail">السراي الشهابي</h3>
+            <p id="gallery-note-serail">بدأ تشييد السراي جنوب الميدان في النصف الأول من القرن الثامن عشر في عهد الأمير ملحم الشهابي، وأكمله ابنه يوسف. بتفرجينا صورة ماتسون العتبة الحجرية الكبيرة والمدخل، والسراي هو المعلم المرتبط اليوم بالبلدية على الخريطة.</p>
+            <p class="photo-credit" id="gallery-credit-serail"><a href="https://www.loc.gov/pictures/collection/matpc/item/mpc2010000953/PP" target="_blank" rel="noopener noreferrer">مجموعة ماتسون، مكتبة الكونغرس</a> · <a href="https://www.loc.gov/pictures/collection/matpc/rights.html" target="_blank" rel="noopener noreferrer">لا قيود نشر معروفة</a> · صورة أرشيفية · <a href="https://whc.unesco.org/document/1118#page=143" target="_blank" rel="noopener noreferrer">مرجع النبذة</a></p>
+          </div>
+        </article>
+        <article class="landmark-card" id="guide-alley">
+          <button type="button" id="gallery-photo-alley" class="card-image" data-gallery-place="alley" aria-label="شوف الدرج والزواريب عالخريطة">
+            <img src="./assets/deir-al-qamar-rosemary-lane.jpg" alt="إكليل الجبل المزهر قرب جدار حجري في أحد شوارع البلدة" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3 tabindex="-1" id="guide-title-alley">الدرج والزواريب</h3>
+            <p id="gallery-note-alley">من ساحة الميدان بتتفرّع شوارع مرصوفة وممرات بتوصل بين الأحياء. توثّق دراسة إيكوموس رصف الطرق في القرن السابع عشر، ضمن أعمال شملت تمديدات المياه والتصريف. الصورة من أحد شوارع دير القمر وبتلتقط جانباً من المشهد اليومي بين الحجر والنبات.</p>
+            <p class="photo-credit" id="gallery-credit-alley"><a href="https://commons.wikimedia.org/wiki/File:Deir_El-Qamar_08.jpg" target="_blank" rel="noopener noreferrer">Patrice Bon</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0 1.0</a> · ٢٠١٩ · <a href="https://whc.unesco.org/document/1118#page=143" target="_blank" rel="noopener noreferrer">مرجع النبذة</a></p>
+          </div>
+        </article>
+        <article class="landmark-card" id="guide-hill">
+          <button type="button" id="gallery-photo-hill" class="card-image" data-gallery-place="hill" aria-label="شوف التلّة والمدرّجات عالخريطة">
+            <img src="./assets/deir-al-qamar-hills.jpg" alt="منظر عام للتلال المحيطة بدير القمر" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3 tabindex="-1" id="guide-title-hill">التلّة والمدرّجات</h3>
+            <p id="gallery-note-hill">بتنفتح دير القمر على الوادي من منحدر مبنيّ على مدرّجات. في الصورة الأرشيفية بتظهر خطوط المدرّجات الحجرية على السفح، وفي الصورة الأحدث منشوف امتداد التلال حوالي البلدة. الصورتان بتوثّقا المشهد العام، وموقع العلامة عالخريطة تقريبي.</p>
+            <p class="photo-credit" id="gallery-credit-hill"><a href="https://commons.wikimedia.org/wiki/File:Collines_de_Deir_El_Qamar.jpg" target="_blank" rel="noopener noreferrer">Camille Allam</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" target="_blank" rel="noopener noreferrer">ملكية عامة</a> · ٢٠٠٧ · <a href="https://whc.unesco.org/document/1118#page=143" target="_blank" rel="noopener noreferrer">مرجع النبذة</a></p>
+            <details class="guide-photos">
+              <summary>صور إضافية (١)</summary>
+              <figure class="guide-photo" data-curated-archive="hill">
+                <a href="https://commons.wikimedia.org/wiki/File:Beit_Ed-Din._The_Shehab_Palace_(held_as_a_national_monument)._Lebanon._Deir_el-Kamr._Typical_terraced_hillsides_LOC_matpc.15453.jpg" target="_blank" rel="noopener noreferrer"><img src="./assets/deir-al-qamar-terraces-matson.jpg" alt="مدرّجات المنحدرات في صورة أرشيفية من مجموعة ماتسون" loading="lazy" decoding="async"></a>
+                <figcaption><span>مدرّجات المنحدرات في صورة أرشيفية من مجموعة ماتسون · نحو ١٩٢٠</span><small class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Beit_Ed-Din._The_Shehab_Palace_(held_as_a_national_monument)._Lebanon._Deir_el-Kamr._Typical_terraced_hillsides_LOC_matpc.15453.jpg" target="_blank" rel="noopener noreferrer">مجموعة ماتسون، مكتبة الكونغرس</a> · <a href="https://www.loc.gov/pictures/collection/matpc/rights.html" target="_blank" rel="noopener noreferrer">لا قيود نشر معروفة</a></small></figcaption>
+              </figure>
+            </details>
+          </div>
+        </article>
+        </div>
+      </details>
       <button type="button" class="primary" id="gallery-map">استكشف الخريطة الشعورية</button>
       <p class="gallery-source">عن تاريخ المعالم <a href="https://whc.unesco.org/document/1118#page=143" target="_blank" rel="noopener noreferrer">وثيقة اليونسكو</a> و<a href="https://www.lebarmy.gov.lb/sites/default/files/army_magazine/12_18/ISSUE%20400.pdf#page=100" target="_blank" rel="noopener noreferrer">مجلة الجيش</a>. الصور مقتصّة للعرض.</p>
     </section>
@@ -348,6 +461,8 @@
           <div id="selection-notes" class="selection-notes" hidden>
             <img id="selection-photo" alt="">
             <p id="selection-description"></p>
+            <div id="selection-credit"></div>
+            <button type="button" class="secondary" id="selection-guide">صور المعلم وتاريخه</button>
           </div>
           <p class="survey-copy"><button type="button" class="primary" id="open-impression" hidden>شاركنا شعورك</button></p>
           <p id="memory-count" class="memory-count" hidden></p>
@@ -359,6 +474,7 @@
               <button type="button" class="secondary" data-archive-kind="photo" aria-pressed="false">صور قديمة</button>
             </div>
             <p class="memory-count" id="archive-status" role="status" hidden></p>
+            <div id="curated-archive" class="curated-archive" hidden></div>
             <ul class="memory-list" id="place-memories"></ul>
             <div class="archive-pages archive-controls" id="archive-pages" hidden>
               <button type="button" class="secondary" id="archive-previous">السابق</button>

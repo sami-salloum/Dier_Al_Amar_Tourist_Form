@@ -148,6 +148,18 @@ button.card-image { width: 100%; padding: 0; border: 0; cursor: pointer; }
 .card-body .secondary { width: 100%; }
 .gallery-source { margin-top: 15px; color: var(--muted); font-size: 14px; }
 .gallery-source a { color: var(--gold); text-underline-offset: 3px; }
+.more-landmarks { margin-bottom: 18px; }
+.more-landmarks > summary { color: var(--olive); font-weight: 700; padding-block: 9px; }
+.more-landmarks .landmark-gallery { margin-top: 9px; }
+.guide-photos { width: 100%; padding-top: 7px; border-top: 1px solid var(--line); }
+.guide-photos > summary { color: var(--accent); font-weight: 700; }
+.guide-photo { margin: 8px 0 12px; }
+.guide-photo:last-child { margin-bottom: 2px; }
+.guide-photo img { display: block; width: 100%; max-height: 210px; object-fit: contain; border-radius: 8px; background: var(--field); }
+.guide-photo figcaption { margin-top: 4px; font-size: 14px; line-height: 1.45; }
+.guide-photo figcaption small { display: block; }
+.curated-archive { display: grid; gap: 6px; margin-bottom: 10px; }
+.curated-archive .guide-photo { margin-block: 3px; }
 .fields { display: grid; gap: 15px; margin-bottom: 20px; }
 label { display: grid; gap: 5px; }
 label span.hint { color: var(--muted); font-size: 14px; }
@@ -266,6 +278,7 @@ textarea { resize: vertical; min-height: 105px; }
 .selection-notes:not([hidden]) { padding-bottom: 12px; border-bottom: 1px solid var(--line); margin-bottom: 14px; }
 .selection-notes img { display: block; width: 100%; max-height: 176px; object-fit: cover; border-radius: 10px; margin-bottom: 9px; }
 .selection-notes p { margin: 0; }
+.selection-notes #selection-credit { margin: 5px 0 8px; }
 .memory-count { color: var(--muted); font-size: 14px; margin: -1px 0 10px; }
 .emotion-bar { display: flex; height: 9px; overflow: hidden; border-radius: 9px; margin: 0 0 14px; }
 .emotion-bar span { background: var(--category); }
