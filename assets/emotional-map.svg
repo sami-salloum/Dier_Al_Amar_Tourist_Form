@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" preserveAspectRatio="none" aria-hidden="true">
+  <defs>
+    <radialGradient id="village-glow" cx=".50" cy=".58" r=".56">
+      <stop stop-color="#f7e7c3"/>
+      <stop offset="1" stop-color="#dac49e"/>
+    </radialGradient>
+    <radialGradient id="amber-glow">
+      <stop stop-color="#ffd877" stop-opacity=".36"/>
+      <stop offset=".38" stop-color="#f4ba6e" stop-opacity=".28"/>
+      <stop offset=".72" stop-color="#e7ae73" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#a13322" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="stone-hatch" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 8 8 0" stroke="#d1a37a" stroke-opacity=".10" stroke-width=".6"/>
+    </pattern>
+  </defs>
+  <path fill="url(#village-glow)" d="M0 0h720v480H0z"/>
+  <g fill="none" stroke="#9b7d52" stroke-opacity=".23">
+    <path d="M279 0C333 29 405 25 499 16s170 2 221 44M240 0c65 58 164 50 252 34s173 9 228 51M215 0c62 84 173 76 277 56s174 14 228 59M178 0c18 56 59 89 122 107 67 19 125 4 191-24s158 7 229 69M148 0c13 65 52 112 123 137 71 25 158 24 230-13s154-7 219 59M122 0c-2 81 42 141 115 166 86 30 196 48 286-4 55-32 133-10 197 58"/>
+    <path d="M0 341c47-51 69-37 100-4s71 66 132 77c66 13 125 11 190 66M0 372c38-42 71-29 109 15s63 41 119 54c27 6 85 18 122 39M0 403c42-32 72-18 104 13 37 36 61 42 114 49l55 15M0 433c38-27 68-12 103 15 20 15 45 24 72 32M0 459c32-18 55-10 84 21"/>
+    <path d="M720 302c-70-41-139-29-184 11s-41 104 5 167m179-153c-62-40-124-23-162 11s-38 87 9 142m153-132c-50-29-109-13-141 14s-30 77 8 118m133-106c-62-31-112-5-127 23s-7 58 21 83"/>
+  </g>
+  <path d="M0 259c68-14 114-82 169-68s121 76 191 45c73-33 122-81 179-55s87 70 181 60M117 480c26-67 113-108 186-133 74-25 119-51 155-105 30-45 40-91 121-118 48-15 100-10 141 7" fill="none" stroke="#977550" stroke-opacity=".42" stroke-width="6"/>
+  <path d="M24 278c93-7 107-70 169-50s114 62 205 19 89-23 124 3 82 43 165 24M212 116c57 14 97 45 132 81s66 51 120 46 85 18 103 62" fill="none" stroke="#af8964" stroke-opacity=".42" stroke-width="2"/>
+  <g fill="url(#amber-glow)">
+    <ellipse cx="101" cy="82" rx="59" ry="53"/>
+    <ellipse cx="209" cy="120" rx="61" ry="59"/>
+    <ellipse cx="324" cy="125" rx="80" ry="55"/>
+    <ellipse cx="482" cy="115" rx="69" ry="58"/>
+    <ellipse cx="590" cy="72" rx="75" ry="59"/>
+    <ellipse cx="137" cy="206" rx="61" ry="62"/>
+    <ellipse cx="250" cy="178" rx="86" ry="63"/>
+    <ellipse cx="437" cy="192" rx="89" ry="66"/>
+    <ellipse cx="554" cy="178" rx="74" ry="60"/>
+    <ellipse cx="223" cy="240" rx="72" ry="56"/>
+    <ellipse cx="338" cy="233" rx="104" ry="77"/>
+    <ellipse cx="518" cy="264" rx="77" ry="67"/>
+    <ellipse cx="216" cy="298" rx="76" ry="64"/>
+    <ellipse cx="403" cy="307" rx="91" ry="65"/>
+    <ellipse cx="122" cy="374" rx="61" ry="55"/>
+    <ellipse cx="360" cy="389" rx="72" ry="55"/>
+    <ellipse cx="619" cy="403" rx="70" ry="52"/>
+  </g>
+  <path d="M209 205 342 154 399 171 484 141 518 212 470 295 347 339 250 291Z" fill="url(#stone-hatch)"/>
+  <g fill="#b85135" stroke="#ce8056" stroke-opacity=".68" stroke-width=".65">
+    <path d="m217 208 16-7 6 13-16 7Zm22-14 14-5 5 13-14 5Zm-13 33 13-5 4 10-13 5Zm38-17 15-5 5 12-15 6Zm16-17 14-5 4 11-14 5Zm22-10 20-6 4 15-20 6Zm20 23 14-3 3 11-14 4Zm28-22 17 3-2 12-17-2Zm23 9 16 4-3 12-16-4Zm21 13 18 3-2 12-18-3Zm32-23 15-8 6 12-15 7Zm17-22 14-8 6 10-14 8Zm22-10 19-4 3 14-19 4Zm24 28 16 10-7 12-16-10Zm10 25 14 8-7 13-14-9Z"/>
+    <path d="m258 249 18 2-1 12-18-2Zm17 17 19 1-1 13-19-2Zm32-1 20-3 2 12-20 4Zm-4 24 15-3 2 11-15 3Zm28-9 19-8 5 13-19 8Zm17 17 16-7 4 11-16 7Zm-9 19 13-5 4 9-13 6Zm35-37 17-8 6 11-18 9Zm24-21 14-6 4 10-14 6Zm14 19 20-6 4 13-20 6Zm16-39 17-9 6 11-17 9Zm21 12 13-6 5 10-13 7Zm21-15 17-7 6 13-17 7Zm17 22 15 3-2 11-15-2Zm25 3 17 7-4 12-18-7Zm12 21 14 4-4 12-14-5Z"/>
+  </g>
+  <g fill="#8b8a58" opacity=".62">
+    <ellipse cx="74" cy="82" rx="17" ry="13"/><ellipse cx="107" cy="73" rx="14" ry="11"/>
+    <ellipse cx="91" cy="111" rx="14" ry="12"/><ellipse cx="123" cy="99" rx="16" ry="12"/>
+    <ellipse cx="145" cy="117" rx="12" ry="10"/><ellipse cx="64" cy="123" rx="13" ry="10"/>
+    <ellipse cx="86" cy="147" rx="17" ry="13"/><ellipse cx="119" cy="143" rx="13" ry="10"/>
+    <ellipse cx="505" cy="403" rx="17" ry="12"/><ellipse cx="534" cy="421" rx="15" ry="11"/>
+    <ellipse cx="482" cy="432" rx="12" ry="10"/>
+  </g>
+</svg>
